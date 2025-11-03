@@ -1,0 +1,13 @@
+#include <iostream> 
+
+using namespace std; 
+
+int main() 
+{ 
+
+    cout<<"Hello World"<<endl; 
+    cout<<"alguma coisa!"<<endl; 
+    cout<<"A Ana é legal!"; 
+
+    return 0; 
+} 
